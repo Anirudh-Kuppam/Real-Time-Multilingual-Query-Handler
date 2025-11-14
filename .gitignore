@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pt
+*.bin
+backend/models/
+.vscode/
+data/*.json
